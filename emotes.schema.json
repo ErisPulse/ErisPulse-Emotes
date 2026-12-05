@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ErisPulse/ErisPulse-Emotes/main/emotes.schema.json",
+  "title": "ErisPulse-Emotes 索引",
+  "description": "emotes.json 的结构：一个表情包的元信息、分类与全部表情",
+  "type": "object",
+  "required": ["name", "by", "license", "count", "width", "height", "format", "categories", "emotes"],
+  "properties": {
+    "name": { "type": "string", "description": "表情包名" },
+    "character": { "type": "string", "description": "角色名" },
+    "by": { "type": "string", "description": "角色与表情包作者" },
+    "tool": {
+      "type": "object",
+      "description": "制作工具",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "model": { "type": "string", "format": "uri", "description": "角色模型下载页" },
+    "license": { "type": "string", "description": "SPDX 标识" },
+    "license_url": { "type": "string", "format": "uri" },
+    "count": { "type": "integer", "minimum": 1, "description": "表情总数，须等于 emotes 长度" },
+    "width": { "type": "integer", "minimum": 1 },
+    "height": { "type": "integer", "minimum": 1 },
+    "format": { "type": "string", "description": "图片格式，如 gif" },
+    "transparent": { "type": "boolean" },
+    "loop": { "type": "boolean", "description": "是否无限循环" },
+    "cdn": { "type": "string", "format": "uri", "description": "拼接 file 即得完整 URL" },
+    "categories": {
+      "type": "object",
+      "description": "分类键 -> 分类信息",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name_zh", "name_en", "emotes"],
+        "properties": {
+          "name_zh": { "type": "string" },
+          "name_en": { "type": "string" },
+          "emotes": { "type": "array", "items": { "type": "string" }, "description": "该分类下的 slug 列表" }
+        }
+      }
+    },
+    "emotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name", "category", "file", "size", "frames", "duration_ms"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "唯一短名，即文件名（不含扩展名）" },
+          "name": { "type": "string", "description": "原名（中文）" },
+          "category": { "type": "string", "description": "所属分类键" },
+          "file": { "type": "string", "pattern": "^gifs/.+\\.gif$", "description": "相对仓库根的文件路径" },
+          "size": { "type": "integer", "description": "边长（像素），宽高相同" },
+          "frames": { "type": "integer", "minimum": 1 },
+          "duration_ms": { "type": "integer", "minimum": 0, "description": "单次循环时长（毫秒）" },
+          "bytes": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  }
+}

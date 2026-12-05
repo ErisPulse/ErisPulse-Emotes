@@ -1,0 +1,9 @@
+# 文本文件统一 LF 入库（放在前面，后面的 binary 规则按扩展名覆盖）
+* text=auto eol=lf
+
+# 动图与图片：按二进制处理，不做行尾转换、不做文本 diff
+*.gif binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary

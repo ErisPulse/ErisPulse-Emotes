@@ -1,0 +1,2639 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ErisPulse/ErisPulse-Emotes/main/emotes.schema.json",
+  "name": "小eris",
+  "character": "小eris",
+  "by": "ErisPulse",
+  "tool": {
+    "name": "EmoteLab",
+    "url": "https://emotelab.app/zh-Hans"
+  },
+  "model": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849937920",
+  "license": "CC-BY-NC-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "count": 229,
+  "width": 240,
+  "height": 240,
+  "format": "gif",
+  "transparent": true,
+  "loop": true,
+  "cdn": "https://raw.githubusercontent.com/ErisPulse/ErisPulse-Emotes/main/",
+  "categories": {
+    "greet": {
+      "name_zh": "问候",
+      "name_en": "Greeting",
+      "emotes": [
+        "arrive",
+        "arrive-chopsticks",
+        "arrive-spoon",
+        "wave-1",
+        "wave-2"
+      ]
+    },
+    "happy": {
+      "name_zh": "开心",
+      "name_en": "Happy",
+      "emotes": [
+        "celebrate",
+        "cheer-on",
+        "cheers",
+        "glowstick-1",
+        "glowstick-2",
+        "heart-1",
+        "heart-2",
+        "heart-3",
+        "hit-heart",
+        "laugh",
+        "laugh-point",
+        "nod",
+        "raid-1",
+        "raid-2",
+        "thumbs-down",
+        "thumbs-up",
+        "trophy",
+        "yay"
+      ]
+    },
+    "love": {
+      "name_zh": "喜爱",
+      "name_en": "Love",
+      "emotes": [
+        "blush-1",
+        "blush-2",
+        "boop",
+        "gift-1",
+        "gift-2",
+        "gift-3",
+        "love-letter",
+        "pat-head-1",
+        "pat-head-2",
+        "read-blush",
+        "rose",
+        "ruffle-hair",
+        "shy-1",
+        "shy-2",
+        "shy-3",
+        "squish-cheeks"
+      ]
+    },
+    "playful": {
+      "name_zh": "顽皮",
+      "name_en": "Playful",
+      "emotes": [
+        "dance-1",
+        "dance-2",
+        "dance-3",
+        "dance-4",
+        "dance-strut",
+        "game",
+        "guitar",
+        "magic",
+        "shake-cola",
+        "sing",
+        "six-seven",
+        "six-seven-blank",
+        "swat-fly",
+        "sway-1",
+        "sway-2",
+        "tongue-1",
+        "tongue-2",
+        "tongue-3",
+        "tongue-4",
+        "wink"
+      ]
+    },
+    "idle": {
+      "name_zh": "发呆",
+      "name_en": "Idle",
+      "emotes": [
+        "blank-1",
+        "blank-2",
+        "blank-3",
+        "blank-sticker-1",
+        "blank-sticker-2",
+        "blank-sticker-3",
+        "bubble-1",
+        "bubble-2",
+        "hypnotize",
+        "pngtuber-idle-1",
+        "pngtuber-idle-2",
+        "popcat-smooth",
+        "popcat-stepped",
+        "trashtuber-idle"
+      ]
+    },
+    "pngtuber": {
+      "name_zh": "虚拟形象",
+      "name_en": "PNGTuber",
+      "emotes": [
+        "pngtuber-lecture",
+        "pngtuber-loading",
+        "pngtuber-talk-1",
+        "pngtuber-talk-2",
+        "trashtuber-lecture",
+        "trashtuber-talk"
+      ]
+    },
+    "think": {
+      "name_zh": "思考",
+      "name_en": "Thinking",
+      "emotes": [
+        "draw-1",
+        "expect-1",
+        "expect-2",
+        "expect-3",
+        "idea",
+        "nerd-1",
+        "nerd-2",
+        "nerd-3",
+        "question",
+        "read",
+        "record-1",
+        "record-2",
+        "sketchpad",
+        "think-confident",
+        "think-serious"
+      ]
+    },
+    "react": {
+      "name_zh": "反应",
+      "name_en": "Reactions",
+      "emotes": [
+        "blow-nose",
+        "button",
+        "button-slam",
+        "cheese-face",
+        "cut",
+        "dizzy",
+        "easter",
+        "exclaim",
+        "hit-coin",
+        "hit-slipper",
+        "megaphone",
+        "mute-1",
+        "mute-2",
+        "nervous-1",
+        "nervous-2",
+        "nervous-3",
+        "plot-twist",
+        "point",
+        "press",
+        "pumpkin",
+        "ring-bell",
+        "score-ten",
+        "score-zero",
+        "shake-head",
+        "shock",
+        "snap-camera",
+        "snap-phone",
+        "sweat",
+        "tape",
+        "this-is-fine-1",
+        "this-is-fine-2",
+        "this-is-fine-3",
+        "this-is-fine-4",
+        "this-is-fine-5",
+        "this-is-fine-6",
+        "wipe-sweat-1",
+        "wipe-sweat-2"
+      ]
+    },
+    "sad": {
+      "name_zh": "难过",
+      "name_en": "Sad",
+      "emotes": [
+        "bug",
+        "cry-1",
+        "cry-2",
+        "cry-3",
+        "dead",
+        "hurt",
+        "scared-1",
+        "scared-2",
+        "scared-cross",
+        "self-comfort",
+        "sick",
+        "sick-in-bed"
+      ]
+    },
+    "angry": {
+      "name_zh": "生气",
+      "name_en": "Angry",
+      "emotes": [
+        "angry",
+        "bite-1",
+        "bite-2",
+        "burn-1",
+        "burn-2",
+        "clown-1",
+        "clown-2",
+        "crowbar-1",
+        "crowbar-2",
+        "crowbar-3",
+        "draw-2",
+        "gun",
+        "hungry-fork-knife",
+        "jail-1",
+        "jail-2",
+        "knife-1",
+        "knife-2",
+        "knock-head",
+        "slam-table-left",
+        "slam-table-right",
+        "slam-table-smooth",
+        "slam-table-stepped",
+        "slipper-1",
+        "slipper-2",
+        "spray",
+        "trash",
+        "type-angry",
+        "type-annoyed",
+        "work-angry"
+      ]
+    },
+    "eat": {
+      "name_zh": "吃喝",
+      "name_en": "Food & Drink",
+      "emotes": [
+        "cake",
+        "drink",
+        "eat-donut",
+        "eat-popcorn",
+        "eat-watermelon",
+        "energy-drink-1",
+        "energy-drink-2",
+        "hungry-chopsticks",
+        "hydrate",
+        "lick",
+        "lick-icecream",
+        "lick-popsicle",
+        "loading-tea",
+        "pillow-lick",
+        "pot-magic-1",
+        "pot-magic-2",
+        "pot-stir-1",
+        "pot-stir-2",
+        "tea-1",
+        "tea-2",
+        "tea-3"
+      ]
+    },
+    "work": {
+      "name_zh": "工作",
+      "name_en": "Working",
+      "emotes": [
+        "battery-charging",
+        "battery-low",
+        "draw-3",
+        "drive",
+        "loading-mug",
+        "loading-sleep",
+        "stop",
+        "stop-work",
+        "toilet-break-easy",
+        "toilet-break-hard",
+        "type",
+        "work",
+        "work-nap",
+        "work-tired"
+      ]
+    },
+    "money": {
+      "name_zh": "金钱",
+      "name_en": "Money",
+      "emotes": [
+        "gimme-money",
+        "money",
+        "pay-card",
+        "red-packet-1",
+        "red-packet-2",
+        "take-my-money"
+      ]
+    },
+    "sleep": {
+      "name_zh": "睡觉",
+      "name_en": "Sleep",
+      "emotes": [
+        "pillow-rub-1",
+        "pillow-rub-2",
+        "sleep",
+        "sleep-prepare-1",
+        "sleep-prepare-2",
+        "sleep-uu"
+      ]
+    },
+    "cool": {
+      "name_zh": "耍酷",
+      "name_en": "Cool",
+      "emotes": [
+        "fan-1",
+        "fan-2",
+        "folding-fan",
+        "shades-glare",
+        "shades-glare-pixel",
+        "shades-loop",
+        "shades-off"
+      ]
+    },
+    "music": {
+      "name_zh": "音乐",
+      "name_en": "Music",
+      "emotes": [
+        "music-1",
+        "music-2",
+        "music-3"
+      ]
+    }
+  },
+  "emotes": [
+    {
+      "slug": "arrive",
+      "name": "到达",
+      "category": "greet",
+      "file": "gifs/arrive.gif",
+      "size": 240,
+      "frames": 105,
+      "duration_ms": 2100,
+      "bytes": 983645
+    },
+    {
+      "slug": "arrive-chopsticks",
+      "name": "到达(拿筷子)",
+      "category": "greet",
+      "file": "gifs/arrive-chopsticks.gif",
+      "size": 240,
+      "frames": 110,
+      "duration_ms": 2200,
+      "bytes": 1108925
+    },
+    {
+      "slug": "arrive-spoon",
+      "name": "到达(拿勺子)",
+      "category": "greet",
+      "file": "gifs/arrive-spoon.gif",
+      "size": 240,
+      "frames": 110,
+      "duration_ms": 2200,
+      "bytes": 1116296
+    },
+    {
+      "slug": "wave-1",
+      "name": "打招呼 1",
+      "category": "greet",
+      "file": "gifs/wave-1.gif",
+      "size": 240,
+      "frames": 117,
+      "duration_ms": 2340,
+      "bytes": 1363480
+    },
+    {
+      "slug": "wave-2",
+      "name": "打招呼 2",
+      "category": "greet",
+      "file": "gifs/wave-2.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1152576
+    },
+    {
+      "slug": "celebrate",
+      "name": "庆祝",
+      "category": "happy",
+      "file": "gifs/celebrate.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 760509
+    },
+    {
+      "slug": "cheer-on",
+      "name": "加油",
+      "category": "happy",
+      "file": "gifs/cheer-on.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 532777
+    },
+    {
+      "slug": "cheers",
+      "name": "干杯",
+      "category": "happy",
+      "file": "gifs/cheers.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 726767
+    },
+    {
+      "slug": "glowstick-1",
+      "name": "荧光棒 1",
+      "category": "happy",
+      "file": "gifs/glowstick-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 576081
+    },
+    {
+      "slug": "glowstick-2",
+      "name": "荧光棒 2",
+      "category": "happy",
+      "file": "gifs/glowstick-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 565476
+    },
+    {
+      "slug": "heart-1",
+      "name": "爱心 1",
+      "category": "happy",
+      "file": "gifs/heart-1.gif",
+      "size": 240,
+      "frames": 108,
+      "duration_ms": 2160,
+      "bytes": 1176456
+    },
+    {
+      "slug": "heart-2",
+      "name": "爱心 2",
+      "category": "happy",
+      "file": "gifs/heart-2.gif",
+      "size": 240,
+      "frames": 107,
+      "duration_ms": 2140,
+      "bytes": 1193769
+    },
+    {
+      "slug": "heart-3",
+      "name": "爱心 3",
+      "category": "happy",
+      "file": "gifs/heart-3.gif",
+      "size": 240,
+      "frames": 97,
+      "duration_ms": 1940,
+      "bytes": 1098123
+    },
+    {
+      "slug": "hit-heart",
+      "name": "被击中(爱心)",
+      "category": "happy",
+      "file": "gifs/hit-heart.gif",
+      "size": 240,
+      "frames": 42,
+      "duration_ms": 840,
+      "bytes": 458231
+    },
+    {
+      "slug": "laugh",
+      "name": "笑",
+      "category": "happy",
+      "file": "gifs/laugh.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 533965
+    },
+    {
+      "slug": "laugh-point",
+      "name": "笑(指)",
+      "category": "happy",
+      "file": "gifs/laugh-point.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 520620
+    },
+    {
+      "slug": "nod",
+      "name": "点头",
+      "category": "happy",
+      "file": "gifs/nod.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 452185
+    },
+    {
+      "slug": "raid-1",
+      "name": "Raid 1",
+      "category": "happy",
+      "file": "gifs/raid-1.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 704052
+    },
+    {
+      "slug": "raid-2",
+      "name": "Raid 2",
+      "category": "happy",
+      "file": "gifs/raid-2.gif",
+      "size": 240,
+      "frames": 105,
+      "duration_ms": 2100,
+      "bytes": 938936
+    },
+    {
+      "slug": "thumbs-down",
+      "name": "反向点赞",
+      "category": "happy",
+      "file": "gifs/thumbs-down.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 563269
+    },
+    {
+      "slug": "thumbs-up",
+      "name": "点赞",
+      "category": "happy",
+      "file": "gifs/thumbs-up.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 565267
+    },
+    {
+      "slug": "trophy",
+      "name": "胜利 1",
+      "category": "happy",
+      "file": "gifs/trophy.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 1010761
+    },
+    {
+      "slug": "yay",
+      "name": "耶",
+      "category": "happy",
+      "file": "gifs/yay.gif",
+      "size": 240,
+      "frames": 43,
+      "duration_ms": 860,
+      "bytes": 500703
+    },
+    {
+      "slug": "blush-1",
+      "name": "脸红 1",
+      "category": "love",
+      "file": "gifs/blush-1.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 372463
+    },
+    {
+      "slug": "blush-2",
+      "name": "脸红 2",
+      "category": "love",
+      "file": "gifs/blush-2.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 373557
+    },
+    {
+      "slug": "boop",
+      "name": "碰鼻子",
+      "category": "love",
+      "file": "gifs/boop.gif",
+      "size": 240,
+      "frames": 117,
+      "duration_ms": 2340,
+      "bytes": 1304848
+    },
+    {
+      "slug": "gift-1",
+      "name": "礼物 1",
+      "category": "love",
+      "file": "gifs/gift-1.gif",
+      "size": 240,
+      "frames": 87,
+      "duration_ms": 1740,
+      "bytes": 1003350
+    },
+    {
+      "slug": "gift-2",
+      "name": "礼物 2",
+      "category": "love",
+      "file": "gifs/gift-2.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 750795
+    },
+    {
+      "slug": "gift-3",
+      "name": "礼物 3",
+      "category": "love",
+      "file": "gifs/gift-3.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 957053
+    },
+    {
+      "slug": "love-letter",
+      "name": "情书",
+      "category": "love",
+      "file": "gifs/love-letter.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 777473
+    },
+    {
+      "slug": "pat-head-1",
+      "name": "摸头",
+      "category": "love",
+      "file": "gifs/pat-head-1.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 361235
+    },
+    {
+      "slug": "pat-head-2",
+      "name": "摸头 2",
+      "category": "love",
+      "file": "gifs/pat-head-2.gif",
+      "size": 240,
+      "frames": 20,
+      "duration_ms": 400,
+      "bytes": 222251
+    },
+    {
+      "slug": "read-blush",
+      "name": "书(脸红)",
+      "category": "love",
+      "file": "gifs/read-blush.gif",
+      "size": 240,
+      "frames": 167,
+      "duration_ms": 3340,
+      "bytes": 1871822
+    },
+    {
+      "slug": "rose",
+      "name": "玫瑰",
+      "category": "love",
+      "file": "gifs/rose.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 764148
+    },
+    {
+      "slug": "ruffle-hair",
+      "name": "揉头 1",
+      "category": "love",
+      "file": "gifs/ruffle-hair.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 574815
+    },
+    {
+      "slug": "shy-1",
+      "name": "害羞 1",
+      "category": "love",
+      "file": "gifs/shy-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 561414
+    },
+    {
+      "slug": "shy-2",
+      "name": "害羞 2",
+      "category": "love",
+      "file": "gifs/shy-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 549763
+    },
+    {
+      "slug": "shy-3",
+      "name": "害羞 3",
+      "category": "love",
+      "file": "gifs/shy-3.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 381955
+    },
+    {
+      "slug": "squish-cheeks",
+      "name": "挤脸颊",
+      "category": "love",
+      "file": "gifs/squish-cheeks.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 509753
+    },
+    {
+      "slug": "dance-1",
+      "name": "跳舞 1",
+      "category": "playful",
+      "file": "gifs/dance-1.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1157849
+    },
+    {
+      "slug": "dance-2",
+      "name": "跳舞(Caramelldansen)",
+      "category": "playful",
+      "file": "gifs/dance-2.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 755582
+    },
+    {
+      "slug": "dance-3",
+      "name": "跳舞(Helltaker)",
+      "category": "playful",
+      "file": "gifs/dance-3.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 560687
+    },
+    {
+      "slug": "dance-4",
+      "name": "跳舞(低皮质醇)",
+      "category": "playful",
+      "file": "gifs/dance-4.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 435986
+    },
+    {
+      "slug": "dance-strut",
+      "name": "舞蹈(散味)",
+      "category": "playful",
+      "file": "gifs/dance-strut.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 758905
+    },
+    {
+      "slug": "game",
+      "name": "打游戏",
+      "category": "playful",
+      "file": "gifs/game.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 451835
+    },
+    {
+      "slug": "guitar",
+      "name": "吉他",
+      "category": "playful",
+      "file": "gifs/guitar.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 755140
+    },
+    {
+      "slug": "magic",
+      "name": "魔法",
+      "category": "playful",
+      "file": "gifs/magic.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 374710
+    },
+    {
+      "slug": "shake-cola",
+      "name": "摇可乐",
+      "category": "playful",
+      "file": "gifs/shake-cola.gif",
+      "size": 240,
+      "frames": 13,
+      "duration_ms": 260,
+      "bytes": 156908
+    },
+    {
+      "slug": "sing",
+      "name": "唱歌",
+      "category": "playful",
+      "file": "gifs/sing.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 683164
+    },
+    {
+      "slug": "six-seven",
+      "name": "六七",
+      "category": "playful",
+      "file": "gifs/six-seven.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 376450
+    },
+    {
+      "slug": "six-seven-blank",
+      "name": "六七(呆)",
+      "category": "playful",
+      "file": "gifs/six-seven-blank.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 372240
+    },
+    {
+      "slug": "swat-fly",
+      "name": "拍蝇",
+      "category": "playful",
+      "file": "gifs/swat-fly.gif",
+      "size": 240,
+      "frames": 30,
+      "duration_ms": 600,
+      "bytes": 354322
+    },
+    {
+      "slug": "sway-1",
+      "name": "摇摆 1",
+      "category": "playful",
+      "file": "gifs/sway-1.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 749977
+    },
+    {
+      "slug": "sway-2",
+      "name": "摇摆 2",
+      "category": "playful",
+      "file": "gifs/sway-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 575247
+    },
+    {
+      "slug": "tongue-1",
+      "name": "吐舌 1",
+      "category": "playful",
+      "file": "gifs/tongue-1.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 380837
+    },
+    {
+      "slug": "tongue-2",
+      "name": "吐舌 2",
+      "category": "playful",
+      "file": "gifs/tongue-2.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 370304
+    },
+    {
+      "slug": "tongue-3",
+      "name": "吐舌 3",
+      "category": "playful",
+      "file": "gifs/tongue-3.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 371445
+    },
+    {
+      "slug": "tongue-4",
+      "name": "吐舌 4",
+      "category": "playful",
+      "file": "gifs/tongue-4.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 372307
+    },
+    {
+      "slug": "wink",
+      "name": "眨眼",
+      "category": "playful",
+      "file": "gifs/wink.gif",
+      "size": 240,
+      "frames": 75,
+      "duration_ms": 1500,
+      "bytes": 853833
+    },
+    {
+      "slug": "blank-1",
+      "name": "呆 1",
+      "category": "idle",
+      "file": "gifs/blank-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 530794
+    },
+    {
+      "slug": "blank-2",
+      "name": "呆 2",
+      "category": "idle",
+      "file": "gifs/blank-2.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 913493
+    },
+    {
+      "slug": "blank-3",
+      "name": "呆 3",
+      "category": "idle",
+      "file": "gifs/blank-3.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1112449
+    },
+    {
+      "slug": "blank-sticker-1",
+      "name": "呆(贴纸) 1",
+      "category": "idle",
+      "file": "gifs/blank-sticker-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 568301
+    },
+    {
+      "slug": "blank-sticker-2",
+      "name": "呆(贴纸) 2",
+      "category": "idle",
+      "file": "gifs/blank-sticker-2.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 962647
+    },
+    {
+      "slug": "blank-sticker-3",
+      "name": "呆(贴纸) 3",
+      "category": "idle",
+      "file": "gifs/blank-sticker-3.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1198061
+    },
+    {
+      "slug": "bubble-1",
+      "name": "冒泡 1",
+      "category": "idle",
+      "file": "gifs/bubble-1.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 540630
+    },
+    {
+      "slug": "bubble-2",
+      "name": "冒泡 2",
+      "category": "idle",
+      "file": "gifs/bubble-2.gif",
+      "size": 240,
+      "frames": 117,
+      "duration_ms": 2340,
+      "bytes": 1104041
+    },
+    {
+      "slug": "hypnotize",
+      "name": "催眠",
+      "category": "idle",
+      "file": "gifs/hypnotize.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1186402
+    },
+    {
+      "slug": "pngtuber-idle-1",
+      "name": "PNGTuber 闲置",
+      "category": "idle",
+      "file": "gifs/pngtuber-idle-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 552375
+    },
+    {
+      "slug": "pngtuber-idle-2",
+      "name": "PNGTuber 闲置 2",
+      "category": "idle",
+      "file": "gifs/pngtuber-idle-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 534673
+    },
+    {
+      "slug": "popcat-smooth",
+      "name": "Popcat 平滑",
+      "category": "idle",
+      "file": "gifs/popcat-smooth.gif",
+      "size": 240,
+      "frames": 20,
+      "duration_ms": 400,
+      "bytes": 208704
+    },
+    {
+      "slug": "popcat-stepped",
+      "name": "Popcat 帧",
+      "category": "idle",
+      "file": "gifs/popcat-stepped.gif",
+      "size": 240,
+      "frames": 20,
+      "duration_ms": 400,
+      "bytes": 210635
+    },
+    {
+      "slug": "trashtuber-idle",
+      "name": "TrashTuber 闲置",
+      "category": "idle",
+      "file": "gifs/trashtuber-idle.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 589575
+    },
+    {
+      "slug": "pngtuber-lecture",
+      "name": "PNGTuber 说教",
+      "category": "pngtuber",
+      "file": "gifs/pngtuber-lecture.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 299396
+    },
+    {
+      "slug": "pngtuber-loading",
+      "name": "PNGTuber 加载中",
+      "category": "pngtuber",
+      "file": "gifs/pngtuber-loading.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 613304
+    },
+    {
+      "slug": "pngtuber-talk-1",
+      "name": "PNGTuber 说话",
+      "category": "pngtuber",
+      "file": "gifs/pngtuber-talk-1.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 299021
+    },
+    {
+      "slug": "pngtuber-talk-2",
+      "name": "PNGTuber 说话 2",
+      "category": "pngtuber",
+      "file": "gifs/pngtuber-talk-2.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 289499
+    },
+    {
+      "slug": "trashtuber-lecture",
+      "name": "TrashTuber 说教",
+      "category": "pngtuber",
+      "file": "gifs/trashtuber-lecture.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 316549
+    },
+    {
+      "slug": "trashtuber-talk",
+      "name": "TrashTuber 说话",
+      "category": "pngtuber",
+      "file": "gifs/trashtuber-talk.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 316826
+    },
+    {
+      "slug": "draw-1",
+      "name": "画画(普通)",
+      "category": "think",
+      "file": "gifs/draw-1.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 679524
+    },
+    {
+      "slug": "expect-1",
+      "name": "期待 1",
+      "category": "think",
+      "file": "gifs/expect-1.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1476770
+    },
+    {
+      "slug": "expect-2",
+      "name": "期待 2",
+      "category": "think",
+      "file": "gifs/expect-2.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 752651
+    },
+    {
+      "slug": "expect-3",
+      "name": "期待 3",
+      "category": "think",
+      "file": "gifs/expect-3.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1189405
+    },
+    {
+      "slug": "idea",
+      "name": "主意",
+      "category": "think",
+      "file": "gifs/idea.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 763915
+    },
+    {
+      "slug": "nerd-1",
+      "name": "书呆子 1",
+      "category": "think",
+      "file": "gifs/nerd-1.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 769125
+    },
+    {
+      "slug": "nerd-2",
+      "name": "书呆子 2",
+      "category": "think",
+      "file": "gifs/nerd-2.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 787845
+    },
+    {
+      "slug": "nerd-3",
+      "name": "书呆子 3",
+      "category": "think",
+      "file": "gifs/nerd-3.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 791389
+    },
+    {
+      "slug": "question",
+      "name": "问号",
+      "category": "think",
+      "file": "gifs/question.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 755106
+    },
+    {
+      "slug": "read",
+      "name": "书(阅读)",
+      "category": "think",
+      "file": "gifs/read.gif",
+      "size": 240,
+      "frames": 167,
+      "duration_ms": 3340,
+      "bytes": 1841287
+    },
+    {
+      "slug": "record-1",
+      "name": "记录 1",
+      "category": "think",
+      "file": "gifs/record-1.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1519814
+    },
+    {
+      "slug": "record-2",
+      "name": "记录 2",
+      "category": "think",
+      "file": "gifs/record-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 566432
+    },
+    {
+      "slug": "sketchpad",
+      "name": "画板",
+      "category": "think",
+      "file": "gifs/sketchpad.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 469953
+    },
+    {
+      "slug": "think-confident",
+      "name": "思考(自信地)",
+      "category": "think",
+      "file": "gifs/think-confident.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 556442
+    },
+    {
+      "slug": "think-serious",
+      "name": "思考(认真地)",
+      "category": "think",
+      "file": "gifs/think-serious.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 600381
+    },
+    {
+      "slug": "blow-nose",
+      "name": "吹鼻子",
+      "category": "react",
+      "file": "gifs/blow-nose.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1103552
+    },
+    {
+      "slug": "button",
+      "name": "按钮",
+      "category": "react",
+      "file": "gifs/button.gif",
+      "size": 240,
+      "frames": 17,
+      "duration_ms": 340,
+      "bytes": 185399
+    },
+    {
+      "slug": "button-slam",
+      "name": "按钮 (拍击)",
+      "category": "react",
+      "file": "gifs/button-slam.gif",
+      "size": 240,
+      "frames": 17,
+      "duration_ms": 340,
+      "bytes": 185513
+    },
+    {
+      "slug": "cheese-face",
+      "name": "奶酪糊脸",
+      "category": "react",
+      "file": "gifs/cheese-face.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 748426
+    },
+    {
+      "slug": "cut",
+      "name": "切(剪刀)",
+      "category": "react",
+      "file": "gifs/cut.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 369499
+    },
+    {
+      "slug": "dizzy",
+      "name": "头晕",
+      "category": "react",
+      "file": "gifs/dizzy.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 758749
+    },
+    {
+      "slug": "easter",
+      "name": "复活节",
+      "category": "react",
+      "file": "gifs/easter.gif",
+      "size": 240,
+      "frames": 77,
+      "duration_ms": 1540,
+      "bytes": 824835
+    },
+    {
+      "slug": "exclaim",
+      "name": "叹号",
+      "category": "react",
+      "file": "gifs/exclaim.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 704375
+    },
+    {
+      "slug": "hit-coin",
+      "name": "被击中(硬币)",
+      "category": "react",
+      "file": "gifs/hit-coin.gif",
+      "size": 240,
+      "frames": 42,
+      "duration_ms": 840,
+      "bytes": 464481
+    },
+    {
+      "slug": "hit-slipper",
+      "name": "被击中(拖鞋)",
+      "category": "react",
+      "file": "gifs/hit-slipper.gif",
+      "size": 240,
+      "frames": 42,
+      "duration_ms": 840,
+      "bytes": 464220
+    },
+    {
+      "slug": "megaphone",
+      "name": "扩音器",
+      "category": "react",
+      "file": "gifs/megaphone.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 300567
+    },
+    {
+      "slug": "mute-1",
+      "name": "静音 1",
+      "category": "react",
+      "file": "gifs/mute-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 589467
+    },
+    {
+      "slug": "mute-2",
+      "name": "静音 2",
+      "category": "react",
+      "file": "gifs/mute-2.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 958904
+    },
+    {
+      "slug": "nervous-1",
+      "name": "紧张 1",
+      "category": "react",
+      "file": "gifs/nervous-1.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 674583
+    },
+    {
+      "slug": "nervous-2",
+      "name": "紧张 2",
+      "category": "react",
+      "file": "gifs/nervous-2.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 671041
+    },
+    {
+      "slug": "nervous-3",
+      "name": "紧张 3",
+      "category": "react",
+      "file": "gifs/nervous-3.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 690271
+    },
+    {
+      "slug": "plot-twist",
+      "name": "反转",
+      "category": "react",
+      "file": "gifs/plot-twist.gif",
+      "size": 240,
+      "frames": 68,
+      "duration_ms": 1360,
+      "bytes": 810825
+    },
+    {
+      "slug": "point",
+      "name": "指",
+      "category": "react",
+      "file": "gifs/point.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 461057
+    },
+    {
+      "slug": "press",
+      "name": "按",
+      "category": "react",
+      "file": "gifs/press.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 751023
+    },
+    {
+      "slug": "pumpkin",
+      "name": "南瓜",
+      "category": "react",
+      "file": "gifs/pumpkin.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 632211
+    },
+    {
+      "slug": "ring-bell",
+      "name": "摇铃",
+      "category": "react",
+      "file": "gifs/ring-bell.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 300197
+    },
+    {
+      "slug": "score-ten",
+      "name": "得分(10分)",
+      "category": "react",
+      "file": "gifs/score-ten.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1136012
+    },
+    {
+      "slug": "score-zero",
+      "name": "得分(0分)",
+      "category": "react",
+      "file": "gifs/score-zero.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1135114
+    },
+    {
+      "slug": "shake-head",
+      "name": "摇头",
+      "category": "react",
+      "file": "gifs/shake-head.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 361857
+    },
+    {
+      "slug": "shock",
+      "name": "惊吓",
+      "category": "react",
+      "file": "gifs/shock.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 656555
+    },
+    {
+      "slug": "snap-camera",
+      "name": "抓拍(摄像机)",
+      "category": "react",
+      "file": "gifs/snap-camera.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 935229
+    },
+    {
+      "slug": "snap-phone",
+      "name": "抓拍(手机)",
+      "category": "react",
+      "file": "gifs/snap-phone.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 955865
+    },
+    {
+      "slug": "sweat",
+      "name": "汗",
+      "category": "react",
+      "file": "gifs/sweat.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 740972
+    },
+    {
+      "slug": "tape",
+      "name": "胶带",
+      "category": "react",
+      "file": "gifs/tape.gif",
+      "size": 240,
+      "frames": 70,
+      "duration_ms": 1400,
+      "bytes": 773874
+    },
+    {
+      "slug": "this-is-fine-1",
+      "name": "一切都好 1",
+      "category": "react",
+      "file": "gifs/this-is-fine-1.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 875608
+    },
+    {
+      "slug": "this-is-fine-2",
+      "name": "一切都好 2",
+      "category": "react",
+      "file": "gifs/this-is-fine-2.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 874303
+    },
+    {
+      "slug": "this-is-fine-3",
+      "name": "一切都好 3",
+      "category": "react",
+      "file": "gifs/this-is-fine-3.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 895762
+    },
+    {
+      "slug": "this-is-fine-4",
+      "name": "一切都好 4",
+      "category": "react",
+      "file": "gifs/this-is-fine-4.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 877485
+    },
+    {
+      "slug": "this-is-fine-5",
+      "name": "一切都好 5",
+      "category": "react",
+      "file": "gifs/this-is-fine-5.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 872790
+    },
+    {
+      "slug": "this-is-fine-6",
+      "name": "一切都好 6",
+      "category": "react",
+      "file": "gifs/this-is-fine-6.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 892180
+    },
+    {
+      "slug": "wipe-sweat-1",
+      "name": "汗水(擦1)",
+      "category": "react",
+      "file": "gifs/wipe-sweat-1.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 658285
+    },
+    {
+      "slug": "wipe-sweat-2",
+      "name": "汗水(擦2)",
+      "category": "react",
+      "file": "gifs/wipe-sweat-2.gif",
+      "size": 240,
+      "frames": 60,
+      "duration_ms": 1200,
+      "bytes": 647139
+    },
+    {
+      "slug": "bug",
+      "name": "Bug",
+      "category": "sad",
+      "file": "gifs/bug.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1351006
+    },
+    {
+      "slug": "cry-1",
+      "name": "哭 1",
+      "category": "sad",
+      "file": "gifs/cry-1.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1119028
+    },
+    {
+      "slug": "cry-2",
+      "name": "哭 2",
+      "category": "sad",
+      "file": "gifs/cry-2.gif",
+      "size": 240,
+      "frames": 98,
+      "duration_ms": 1960,
+      "bytes": 1142893
+    },
+    {
+      "slug": "cry-3",
+      "name": "哭 3",
+      "category": "sad",
+      "file": "gifs/cry-3.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 302874
+    },
+    {
+      "slug": "dead",
+      "name": "死亡",
+      "category": "sad",
+      "file": "gifs/dead.gif",
+      "size": 240,
+      "frames": 70,
+      "duration_ms": 1400,
+      "bytes": 779997
+    },
+    {
+      "slug": "hurt",
+      "name": "受伤",
+      "category": "sad",
+      "file": "gifs/hurt.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 363160
+    },
+    {
+      "slug": "scared-1",
+      "name": "害怕 1",
+      "category": "sad",
+      "file": "gifs/scared-1.gif",
+      "size": 240,
+      "frames": 10,
+      "duration_ms": 200,
+      "bytes": 143542
+    },
+    {
+      "slug": "scared-2",
+      "name": "害怕 2",
+      "category": "sad",
+      "file": "gifs/scared-2.gif",
+      "size": 240,
+      "frames": 10,
+      "duration_ms": 200,
+      "bytes": 146899
+    },
+    {
+      "slug": "scared-cross",
+      "name": "害怕(十字架)",
+      "category": "sad",
+      "file": "gifs/scared-cross.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1298763
+    },
+    {
+      "slug": "self-comfort",
+      "name": "自我安慰",
+      "category": "sad",
+      "file": "gifs/self-comfort.gif",
+      "size": 240,
+      "frames": 93,
+      "duration_ms": 1860,
+      "bytes": 1061788
+    },
+    {
+      "slug": "sick",
+      "name": "生病",
+      "category": "sad",
+      "file": "gifs/sick.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1235984
+    },
+    {
+      "slug": "sick-in-bed",
+      "name": "生病(床)",
+      "category": "sad",
+      "file": "gifs/sick-in-bed.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1666304
+    },
+    {
+      "slug": "angry",
+      "name": "生气",
+      "category": "angry",
+      "file": "gifs/angry.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1131597
+    },
+    {
+      "slug": "bite-1",
+      "name": "咬 1",
+      "category": "angry",
+      "file": "gifs/bite-1.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1301727
+    },
+    {
+      "slug": "bite-2",
+      "name": "咬 2",
+      "category": "angry",
+      "file": "gifs/bite-2.gif",
+      "size": 240,
+      "frames": 30,
+      "duration_ms": 600,
+      "bytes": 291316
+    },
+    {
+      "slug": "burn-1",
+      "name": "烧 1",
+      "category": "angry",
+      "file": "gifs/burn-1.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 907347
+    },
+    {
+      "slug": "burn-2",
+      "name": "烧 2",
+      "category": "angry",
+      "file": "gifs/burn-2.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 885614
+    },
+    {
+      "slug": "clown-1",
+      "name": "小丑 1",
+      "category": "angry",
+      "file": "gifs/clown-1.gif",
+      "size": 240,
+      "frames": 117,
+      "duration_ms": 2340,
+      "bytes": 1199385
+    },
+    {
+      "slug": "clown-2",
+      "name": "小丑 2",
+      "category": "angry",
+      "file": "gifs/clown-2.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1055258
+    },
+    {
+      "slug": "crowbar-1",
+      "name": "撬棍 1",
+      "category": "angry",
+      "file": "gifs/crowbar-1.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 864547
+    },
+    {
+      "slug": "crowbar-2",
+      "name": "撬棍 2",
+      "category": "angry",
+      "file": "gifs/crowbar-2.gif",
+      "size": 240,
+      "frames": 75,
+      "duration_ms": 1500,
+      "bytes": 870115
+    },
+    {
+      "slug": "crowbar-3",
+      "name": "撬棍 3",
+      "category": "angry",
+      "file": "gifs/crowbar-3.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 943054
+    },
+    {
+      "slug": "draw-2",
+      "name": "画画(生气)",
+      "category": "angry",
+      "file": "gifs/draw-2.gif",
+      "size": 240,
+      "frames": 13,
+      "duration_ms": 260,
+      "bytes": 154829
+    },
+    {
+      "slug": "gun",
+      "name": "枪",
+      "category": "angry",
+      "file": "gifs/gun.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 359480
+    },
+    {
+      "slug": "hungry-fork-knife",
+      "name": "馋(刀叉)",
+      "category": "angry",
+      "file": "gifs/hungry-fork-knife.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 381017
+    },
+    {
+      "slug": "jail-1",
+      "name": "坐牢 1",
+      "category": "angry",
+      "file": "gifs/jail-1.gif",
+      "size": 240,
+      "frames": 63,
+      "duration_ms": 1260,
+      "bytes": 617113
+    },
+    {
+      "slug": "jail-2",
+      "name": "坐牢 2",
+      "category": "angry",
+      "file": "gifs/jail-2.gif",
+      "size": 240,
+      "frames": 10,
+      "duration_ms": 200,
+      "bytes": 101358
+    },
+    {
+      "slug": "knife-1",
+      "name": "刀 1",
+      "category": "angry",
+      "file": "gifs/knife-1.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 680090
+    },
+    {
+      "slug": "knife-2",
+      "name": "刀 2",
+      "category": "angry",
+      "file": "gifs/knife-2.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 867906
+    },
+    {
+      "slug": "knock-head",
+      "name": "敲头",
+      "category": "angry",
+      "file": "gifs/knock-head.gif",
+      "size": 240,
+      "frames": 30,
+      "duration_ms": 600,
+      "bytes": 325409
+    },
+    {
+      "slug": "slam-table-left",
+      "name": "拍桌(左手帧)",
+      "category": "angry",
+      "file": "gifs/slam-table-left.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 277409
+    },
+    {
+      "slug": "slam-table-right",
+      "name": "拍桌(右手帧)",
+      "category": "angry",
+      "file": "gifs/slam-table-right.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 275981
+    },
+    {
+      "slug": "slam-table-smooth",
+      "name": "拍桌(平滑)",
+      "category": "angry",
+      "file": "gifs/slam-table-smooth.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 283695
+    },
+    {
+      "slug": "slam-table-stepped",
+      "name": "拍桌(帧)",
+      "category": "angry",
+      "file": "gifs/slam-table-stepped.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 281601
+    },
+    {
+      "slug": "slipper-1",
+      "name": "拖鞋 1",
+      "category": "angry",
+      "file": "gifs/slipper-1.gif",
+      "size": 240,
+      "frames": 20,
+      "duration_ms": 400,
+      "bytes": 222291
+    },
+    {
+      "slug": "slipper-2",
+      "name": "拖鞋 2",
+      "category": "angry",
+      "file": "gifs/slipper-2.gif",
+      "size": 240,
+      "frames": 117,
+      "duration_ms": 2340,
+      "bytes": 1371935
+    },
+    {
+      "slug": "spray",
+      "name": "喷剂",
+      "category": "angry",
+      "file": "gifs/spray.gif",
+      "size": 240,
+      "frames": 70,
+      "duration_ms": 1400,
+      "bytes": 792141
+    },
+    {
+      "slug": "trash",
+      "name": "垃圾桶",
+      "category": "angry",
+      "file": "gifs/trash.gif",
+      "size": 240,
+      "frames": 10,
+      "duration_ms": 200,
+      "bytes": 130914
+    },
+    {
+      "slug": "type-angry",
+      "name": "打字(生气)",
+      "category": "angry",
+      "file": "gifs/type-angry.gif",
+      "size": 240,
+      "frames": 17,
+      "duration_ms": 340,
+      "bytes": 180906
+    },
+    {
+      "slug": "type-annoyed",
+      "name": "打字(恼怒)",
+      "category": "angry",
+      "file": "gifs/type-annoyed.gif",
+      "size": 240,
+      "frames": 17,
+      "duration_ms": 340,
+      "bytes": 181006
+    },
+    {
+      "slug": "work-angry",
+      "name": "工作(生气)",
+      "category": "angry",
+      "file": "gifs/work-angry.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1024056
+    },
+    {
+      "slug": "cake",
+      "name": "蛋糕",
+      "category": "eat",
+      "file": "gifs/cake.gif",
+      "size": 240,
+      "frames": 77,
+      "duration_ms": 1540,
+      "bytes": 846298
+    },
+    {
+      "slug": "drink",
+      "name": "喝(饮料杯)",
+      "category": "eat",
+      "file": "gifs/drink.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 372053
+    },
+    {
+      "slug": "eat-donut",
+      "name": "吃(甜甜圈)",
+      "category": "eat",
+      "file": "gifs/eat-donut.gif",
+      "size": 240,
+      "frames": 200,
+      "duration_ms": 4000,
+      "bytes": 2238110
+    },
+    {
+      "slug": "eat-popcorn",
+      "name": "吃(爆米花)",
+      "category": "eat",
+      "file": "gifs/eat-popcorn.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 944279
+    },
+    {
+      "slug": "eat-watermelon",
+      "name": "吃(西瓜)",
+      "category": "eat",
+      "file": "gifs/eat-watermelon.gif",
+      "size": 240,
+      "frames": 20,
+      "duration_ms": 400,
+      "bytes": 216755
+    },
+    {
+      "slug": "energy-drink-1",
+      "name": "饮料(能量饮料1)",
+      "category": "eat",
+      "file": "gifs/energy-drink-1.gif",
+      "size": 240,
+      "frames": 23,
+      "duration_ms": 460,
+      "bytes": 275557
+    },
+    {
+      "slug": "energy-drink-2",
+      "name": "饮料(能量饮料2)",
+      "category": "eat",
+      "file": "gifs/energy-drink-2.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 752715
+    },
+    {
+      "slug": "hungry-chopsticks",
+      "name": "馋(筷子)",
+      "category": "eat",
+      "file": "gifs/hungry-chopsticks.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 375012
+    },
+    {
+      "slug": "hydrate",
+      "name": "补水",
+      "category": "eat",
+      "file": "gifs/hydrate.gif",
+      "size": 240,
+      "frames": 17,
+      "duration_ms": 340,
+      "bytes": 195022
+    },
+    {
+      "slug": "lick",
+      "name": "舔舔",
+      "category": "eat",
+      "file": "gifs/lick.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 569787
+    },
+    {
+      "slug": "lick-icecream",
+      "name": "舔(冰淇淋)",
+      "category": "eat",
+      "file": "gifs/lick-icecream.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 368979
+    },
+    {
+      "slug": "lick-popsicle",
+      "name": "舔(棒冰)",
+      "category": "eat",
+      "file": "gifs/lick-popsicle.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 368969
+    },
+    {
+      "slug": "loading-tea",
+      "name": "加载(茶，咖啡杯)",
+      "category": "eat",
+      "file": "gifs/loading-tea.gif",
+      "size": 240,
+      "frames": 200,
+      "duration_ms": 4000,
+      "bytes": 2260066
+    },
+    {
+      "slug": "pillow-lick",
+      "name": "枕头(舔)",
+      "category": "eat",
+      "file": "gifs/pillow-lick.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 309915
+    },
+    {
+      "slug": "pot-magic-1",
+      "name": "锅(魔法1)",
+      "category": "eat",
+      "file": "gifs/pot-magic-1.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 454770
+    },
+    {
+      "slug": "pot-magic-2",
+      "name": "锅(魔法2)",
+      "category": "eat",
+      "file": "gifs/pot-magic-2.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 531327
+    },
+    {
+      "slug": "pot-stir-1",
+      "name": "锅(搅拌1)",
+      "category": "eat",
+      "file": "gifs/pot-stir-1.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 460149
+    },
+    {
+      "slug": "pot-stir-2",
+      "name": "锅(搅拌2)",
+      "category": "eat",
+      "file": "gifs/pot-stir-2.gif",
+      "size": 240,
+      "frames": 40,
+      "duration_ms": 800,
+      "bytes": 533750
+    },
+    {
+      "slug": "tea-1",
+      "name": "茶 1",
+      "category": "eat",
+      "file": "gifs/tea-1.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 911627
+    },
+    {
+      "slug": "tea-2",
+      "name": "茶 2",
+      "category": "eat",
+      "file": "gifs/tea-2.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 896599
+    },
+    {
+      "slug": "tea-3",
+      "name": "茶 3",
+      "category": "eat",
+      "file": "gifs/tea-3.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1501646
+    },
+    {
+      "slug": "battery-charging",
+      "name": "电池(充电)",
+      "category": "work",
+      "file": "gifs/battery-charging.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1150031
+    },
+    {
+      "slug": "battery-low",
+      "name": "电池(低电位)",
+      "category": "work",
+      "file": "gifs/battery-low.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1161635
+    },
+    {
+      "slug": "draw-3",
+      "name": "画画(疲惫)",
+      "category": "work",
+      "file": "gifs/draw-3.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1116239
+    },
+    {
+      "slug": "drive",
+      "name": "驾驶",
+      "category": "work",
+      "file": "gifs/drive.gif",
+      "size": 240,
+      "frames": 27,
+      "duration_ms": 540,
+      "bytes": 302135
+    },
+    {
+      "slug": "loading-mug",
+      "name": "加载(马克杯)",
+      "category": "work",
+      "file": "gifs/loading-mug.gif",
+      "size": 240,
+      "frames": 200,
+      "duration_ms": 4000,
+      "bytes": 2273513
+    },
+    {
+      "slug": "loading-sleep",
+      "name": "加载(睡觉)",
+      "category": "work",
+      "file": "gifs/loading-sleep.gif",
+      "size": 240,
+      "frames": 200,
+      "duration_ms": 4000,
+      "bytes": 2216927
+    },
+    {
+      "slug": "stop",
+      "name": "停止",
+      "category": "work",
+      "file": "gifs/stop.gif",
+      "size": 240,
+      "frames": 73,
+      "duration_ms": 1460,
+      "bytes": 868518
+    },
+    {
+      "slug": "stop-work",
+      "name": "停止工作",
+      "category": "work",
+      "file": "gifs/stop-work.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1153104
+    },
+    {
+      "slug": "toilet-break-easy",
+      "name": "带薪拉屎(简单模式)",
+      "category": "work",
+      "file": "gifs/toilet-break-easy.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 822912
+    },
+    {
+      "slug": "toilet-break-hard",
+      "name": "带薪拉屎(困难模式)",
+      "category": "work",
+      "file": "gifs/toilet-break-hard.gif",
+      "size": 240,
+      "frames": 108,
+      "duration_ms": 2160,
+      "bytes": 1289565
+    },
+    {
+      "slug": "type",
+      "name": "打字(普通)",
+      "category": "work",
+      "file": "gifs/type.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 546265
+    },
+    {
+      "slug": "work",
+      "name": "工作(普通)",
+      "category": "work",
+      "file": "gifs/work.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 327278
+    },
+    {
+      "slug": "work-nap",
+      "name": "工作(小睡)",
+      "category": "work",
+      "file": "gifs/work-nap.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 1008211
+    },
+    {
+      "slug": "work-tired",
+      "name": "工作(疲倦)",
+      "category": "work",
+      "file": "gifs/work-tired.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 984357
+    },
+    {
+      "slug": "gimme-money",
+      "name": "要米",
+      "category": "money",
+      "file": "gifs/gimme-money.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 1019505
+    },
+    {
+      "slug": "money",
+      "name": "钱",
+      "category": "money",
+      "file": "gifs/money.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 569432
+    },
+    {
+      "slug": "pay-card",
+      "name": "刷卡",
+      "category": "money",
+      "file": "gifs/pay-card.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 573247
+    },
+    {
+      "slug": "red-packet-1",
+      "name": "红包 1",
+      "category": "money",
+      "file": "gifs/red-packet-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 579226
+    },
+    {
+      "slug": "red-packet-2",
+      "name": "红包 2",
+      "category": "money",
+      "file": "gifs/red-packet-2.gif",
+      "size": 240,
+      "frames": 90,
+      "duration_ms": 1800,
+      "bytes": 1030852
+    },
+    {
+      "slug": "take-my-money",
+      "name": "拿走我的钱",
+      "category": "money",
+      "file": "gifs/take-my-money.gif",
+      "size": 240,
+      "frames": 58,
+      "duration_ms": 1160,
+      "bytes": 667999
+    },
+    {
+      "slug": "pillow-rub-1",
+      "name": "枕头(蹭)",
+      "category": "sleep",
+      "file": "gifs/pillow-rub-1.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 309970
+    },
+    {
+      "slug": "pillow-rub-2",
+      "name": "枕头(蹭2)",
+      "category": "sleep",
+      "file": "gifs/pillow-rub-2.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 309444
+    },
+    {
+      "slug": "sleep",
+      "name": "睡觉(普通)",
+      "category": "sleep",
+      "file": "gifs/sleep.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1328653
+    },
+    {
+      "slug": "sleep-prepare-1",
+      "name": "睡觉(准备阶段1)",
+      "category": "sleep",
+      "file": "gifs/sleep-prepare-1.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 988414
+    },
+    {
+      "slug": "sleep-prepare-2",
+      "name": "睡觉(准备阶段2)",
+      "category": "sleep",
+      "file": "gifs/sleep-prepare-2.gif",
+      "size": 240,
+      "frames": 100,
+      "duration_ms": 2000,
+      "bytes": 995644
+    },
+    {
+      "slug": "sleep-uu",
+      "name": "睡觉 (UU)",
+      "category": "sleep",
+      "file": "gifs/sleep-uu.gif",
+      "size": 240,
+      "frames": 133,
+      "duration_ms": 2660,
+      "bytes": 1298427
+    },
+    {
+      "slug": "fan-1",
+      "name": "电风扇 1",
+      "category": "cool",
+      "file": "gifs/fan-1.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 524566
+    },
+    {
+      "slug": "fan-2",
+      "name": "电风扇 2",
+      "category": "cool",
+      "file": "gifs/fan-2.gif",
+      "size": 240,
+      "frames": 50,
+      "duration_ms": 1000,
+      "bytes": 525736
+    },
+    {
+      "slug": "folding-fan",
+      "name": "折扇",
+      "category": "cool",
+      "file": "gifs/folding-fan.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 745614
+    },
+    {
+      "slug": "shades-glare",
+      "name": "墨镜反光",
+      "category": "cool",
+      "file": "gifs/shades-glare.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 971588
+    },
+    {
+      "slug": "shades-glare-pixel",
+      "name": "像素墨镜反光",
+      "category": "cool",
+      "file": "gifs/shades-glare-pixel.gif",
+      "size": 240,
+      "frames": 83,
+      "duration_ms": 1660,
+      "bytes": 938416
+    },
+    {
+      "slug": "shades-loop",
+      "name": "墨镜循环",
+      "category": "cool",
+      "file": "gifs/shades-loop.gif",
+      "size": 240,
+      "frames": 67,
+      "duration_ms": 1340,
+      "bytes": 761099
+    },
+    {
+      "slug": "shades-off",
+      "name": "摘掉墨镜",
+      "category": "cool",
+      "file": "gifs/shades-off.gif",
+      "size": 240,
+      "frames": 97,
+      "duration_ms": 1940,
+      "bytes": 1081274
+    },
+    {
+      "slug": "music-1",
+      "name": "音乐 1",
+      "category": "music",
+      "file": "gifs/music-1.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 914663
+    },
+    {
+      "slug": "music-2",
+      "name": "音乐 2",
+      "category": "music",
+      "file": "gifs/music-2.gif",
+      "size": 240,
+      "frames": 80,
+      "duration_ms": 1600,
+      "bytes": 897822
+    },
+    {
+      "slug": "music-3",
+      "name": "音乐 3",
+      "category": "music",
+      "file": "gifs/music-3.gif",
+      "size": 240,
+      "frames": 33,
+      "duration_ms": 660,
+      "bytes": 370329
+    }
+  ]
+}
